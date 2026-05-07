@@ -1,0 +1,22 @@
+# Maven build output
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Claude Code
+.claude/
+claude.md
+
+# Project docs (internal)
+SOLUTION.md
+
+# JVM crash logs
+hs_err_pid*.log
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+services:
+  order-service:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_SECURITY_USER_NAME: admin
+      SPRING_SECURITY_USER_PASSWORD: secret
+      SPRING_H2_CONSOLE_ENABLED: "true"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8080/api/products || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
